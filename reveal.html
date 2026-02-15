@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Valentine's Day</title>
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body class="page-5" data-audio="assets/song.mp3">
+  <button class="audio-toggle" data-audio-toggle type="button">Mute</button>
+  <audio data-bgm></audio>
+  <audio id="heartbeatAudio" src="assets/heartbeat.mp3"></audio>
+
+  <div class="stars"></div>
+  <div class="floating-hearts" data-hearts="10"></div>
+  <canvas id="fireworks" class="fireworks"></canvas>
+
+  <main class="container" style="text-align: center;">
+    <div class="heart-pulse" aria-hidden="true">❤</div>
+    <h1 class="reveal-title" style="margin: 1.8rem 0 1rem;">Happy Valentine&#39;s Day, My Love ❤</h1>
+    <p class="lead" style="margin: 0 auto 2rem;">Akua, thank you for being my today... and all of my tomorrows.</p>
+    <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+      <button class="btn" id="yesButton" type="button">Yes, Forever ❤</button>
+      <a class="btn btn-outline" data-transition href="index.html">Replay</a>
+    </div>
+
+    <p class="reveal" id="finalMessage" style="margin-top: 2.5rem; font-size: 1.4rem;">With all my heart, Simon</p>
+    <div class="countdown" data-countdown></div>
+  </main>
+
+  <footer>Crafted with love, just for you.</footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
